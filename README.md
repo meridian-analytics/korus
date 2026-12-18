@@ -10,8 +10,7 @@ can be found at [meridian-analytics.github.io/korus](https://meridian-analytics.
 # Installation 
 
 ```
-python -m build
-pip install dist/korus*
+pip install korus
 ```
 
 
@@ -47,15 +46,16 @@ Port's ECHO Program.
 # Project status
 
 Korus is still in its infancy and under active development. We aim to have a first, stable 
-release out by the end of 2025, but until then users should be prepared for substantial and 
+release out by the end of 2027, but until then users should be prepared for substantial and 
 non-backward compatible changes to the code base. If you have any feedback for us, we would 
 love to hear it. Please create an issue with your question or suggestion.
 
 
-# Notes for developers
+# Developer Notes
 
-Publish a new release to PyPy with,
-```
-twine upload dist/korus-X.Y.Z.tar.gz
-```
+## New Releases
 
+  1. Increment the package version in [korus/__init__.py](korus/__init__.py)
+  2. Update the [changelog](docs/source/versions/changelog.rst)
+  3. Build the package with `python -m build`
+  4. Publish the package to PyPi with `python -m twine upload dist/korus-X.Y.Z.tar.gz`

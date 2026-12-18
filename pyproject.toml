@@ -1,3 +1,49 @@
+[project]
+name = "korus"
+dynamic = ["version"]
+description = "Python package for managing acoustic metadata and annotations"
+authors = [
+    { name = "Oliver Kirsebom", email = "oliver.kirsebom@gmail.com" },
+]
+readme = "README.md"
+requires-python = ">=3.10"
+license = "GPL-3.0-or-later"
+license-files = ["LICENSE"]
+
+dependencies = [
+    "soundfile",
+    "pandas",
+    "numpy",
+    "termcolor",
+    "treelib",
+    "tqdm",
+    "tabulate",
+    "pyyaml",
+    "inquirer",
+    "python-dateutil",
+    "datetime_glob",
+]
+
+[tool.setuptools.packages.find]
+include = [
+    "korus*",
+]
+
+[project.urls]
+Repository = "https://git-dev.cs.dal.ca/meridian/korus"
+
+[tool.setuptools.dynamic]
+version = { attr = "korus.__version__" }
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "build",
+]
+
+[project.scripts]
+korus-cli = "korus.cli.cli:main"
+
 [build-system]
-requires = ["setuptools==76.1.0", "wheel"]
+requires = ["setuptools>=84.2.1", "wheel"]
 build-backend = "setuptools.build_meta"
