@@ -55,7 +55,9 @@ love to hear it. Please create an issue with your question or suggestion.
 
 ## New Releases
 
-  1. Increment the package version in [korus/__init__.py](korus/__init__.py)
+  1. On the main branch, increment the package version in [korus/__init__.py](korus/__init__.py)
   2. Update the [changelog](docs/source/versions/changelog.rst)
-  3. Build the package with `python -m build`
-  4. Publish the package to PyPi with `python -m twine upload dist/korus-X.Y.Z.tar.gz`
+  3. Push the changes: `git push origin main`
+  4. Tag the release with the version number: `git tag vX.Y.Z`
+  3. Build the package: `python -m build`
+  4. Publish the package to PyPi: `python -m twine upload dist/korus-X.Y.Z.tar.gz`
