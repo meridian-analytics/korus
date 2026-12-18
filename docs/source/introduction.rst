@@ -34,7 +34,7 @@ platforms such as MongoDB, may be added in the future.
 
 .. caution::
     Korus is still in its infancy and under active development. We aim to have a first, stable 
-    release out by the end of 2025, but until then users should be prepared for substantial and 
+    release out by the end of 2027, but until then users should be prepared for substantial and 
     non-backward compatible changes to the code base. If you have any feedback for us, we would 
     love to hear it. Please create an issue on the 
     `Korus GitHub repository <https://github.com/meridian-analytics/korus>`_.
@@ -211,7 +211,7 @@ data to formats that can readily be ingested by Tethys.
 Relation to Ketos
 =================
 
-`Ketos <https://docs.meridian.cs.dal.ca/ketos/introduction.html>`_ 
+`Ketos <https://meridian-analytics.github.io/ketos/>`_ 
 is a Python package for developing and training deep learning models 
 to solve detection and classification tasks in underwater acoustics.
 
